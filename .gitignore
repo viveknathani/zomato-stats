@@ -1,0 +1,6 @@
+# Contains private order history.
+orders.txt
+orders_with_year.txt
+zomato_orders.sqlite3
+zomato_orders.sqlite3-shm
+zomato_orders.sqlite3-wal
